@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.*
+.abx-self-host
+frames
+.claude
+.agents
+testnet-deploy.log
+*.log

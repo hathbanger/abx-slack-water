@@ -1,0 +1,15 @@
+{
+  "name": "abx-slack-water",
+  "version": "1.0.0",
+  "description": "Slack Water: a seeded tide scene stored as on-chain JavaScript with ABX",
+  "scripts": {
+    "preview": "abx preview --script art.js",
+    "check": "abx preview --script art.js --check --json"
+  },
+  "license": "CC-BY-NC-4.0",
+  "type": "commonjs",
+  "devDependencies": {
+    "@artblocks/abx-cli": "^0.12.2"
+  },
+  "private": true
+}
